@@ -1,0 +1,111 @@
+@layer tokens {
+  :root {
+    --font-family-sans: 'IBM Plex Sans', 'Avenir Next', 'Segoe UI', sans-serif;
+    --font-family-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+    --font-size-eyebrow: 0.72rem;
+    --font-size-label: 0.78rem;
+    --font-size-body-sm: 0.85rem;
+    --font-size-body-md: 0.86rem;
+    --font-size-body-lg: 0.92rem;
+    --font-size-display: clamp(2.5rem, 5vw, 4.6rem);
+    --line-height-body: 1.5;
+    --font-weight-regular: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --color-text-primary: #f3efe6;
+    --color-text-muted: #b9c2cd;
+    --color-surface: rgba(9, 14, 20, 0.72);
+    --color-surface-strong: rgba(13, 19, 27, 0.92);
+    --color-surface-soft: rgba(255, 255, 255, 0.06);
+    --color-surface-elevated: rgba(255, 255, 255, 0.04);
+    --color-surface-card: rgba(255, 255, 255, 0.03);
+    --color-surface-input: rgba(6, 10, 16, 0.8);
+    --color-surface-code: rgba(6, 10, 16, 0.82);
+    --color-border: rgba(243, 239, 230, 0.12);
+    --color-border-strong: rgba(243, 239, 230, 0.22);
+    --color-accent: #f28b30;
+    --color-accent-strong: #ffb157;
+    --color-teal: #34c2b0;
+    --color-teal-soft: rgba(52, 194, 176, 0.15);
+    --color-danger: #ff8c84;
+    --color-danger-soft: rgba(255, 140, 132, 0.16);
+    --color-success: #8ce3aa;
+    --color-success-soft: rgba(140, 227, 170, 0.14);
+    --color-info-soft: rgba(242, 139, 48, 0.14);
+    --color-code-text: #d8e5f4;
+
+    --bg-page:
+      radial-gradient(circle at top left, rgba(228, 108, 10, 0.22), transparent 30%),
+      radial-gradient(circle at top right, rgba(14, 111, 95, 0.24), transparent 24%),
+      linear-gradient(145deg, #11131a 0%, #1b2330 42%, #0f1722 100%);
+    --bg-shell-grid:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    --bg-surface-accent:
+      linear-gradient(135deg, rgba(242, 139, 48, 0.16), rgba(52, 194, 176, 0.08)),
+      var(--color-surface-strong);
+
+    --space-1: 2px;
+    --space-2: 8px;
+    --space-3: 10px;
+    --space-4: 12px;
+    --space-5: 14px;
+    --space-6: 16px;
+    --space-7: 18px;
+    --space-8: 20px;
+    --space-9: 24px;
+    --space-10: 28px;
+    --space-11: 32px;
+    --space-12: 36px;
+    --space-13: 48px;
+    --space-14: 72px;
+
+    --radius-sm: 14px;
+    --radius-md: 16px;
+    --radius-lg: 18px;
+    --radius-xl: 20px;
+    --radius-2xl: 24px;
+    --radius-pill: 999px;
+
+    --shadow-elevated: 0 24px 60px rgba(0, 0, 0, 0.3);
+    --focus-ring: 0 0 0 3px rgba(242, 139, 48, 0.15);
+    --transition-fast: 0.18s ease;
+    --transition-standard: 0.2s ease;
+
+    --container-width: 1180px;
+    --container-gutter: 32px;
+    --container-gutter-mobile: 20px;
+    --shell-grid-size: 48px;
+    --content-min-width: 320px;
+    --json-max-height: 420px;
+
+    --surface: var(--color-surface);
+    --surface-strong: var(--color-surface-strong);
+    --surface-soft: var(--color-surface-soft);
+    --border: var(--color-border);
+    --border-strong: var(--color-border-strong);
+    --accent: var(--color-accent);
+    --accent-strong: var(--color-accent-strong);
+    --teal: var(--color-teal);
+    --teal-soft: var(--color-teal-soft);
+    --text: var(--color-text-primary);
+    --muted: var(--color-text-muted);
+    --danger: var(--color-danger);
+    --danger-soft: var(--color-danger-soft);
+    --success: var(--color-success);
+    --success-soft: var(--color-success-soft);
+    --info-soft: var(--color-info-soft);
+    --shadow: var(--shadow-elevated);
+
+    font-family: var(--font-family-sans);
+    line-height: var(--line-height-body);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-primary);
+    background: var(--bg-page);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

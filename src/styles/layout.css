@@ -1,0 +1,113 @@
+@layer layout {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.9fr);
+    gap: var(--space-8);
+    margin-bottom: var(--space-10);
+  }
+
+  .hero__aside {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-7);
+    margin-bottom: var(--space-7);
+  }
+
+  .grid-two,
+  .grid-three,
+  .metric-grid,
+  .cards-grid,
+  .detail-grid {
+    display: grid;
+    gap: var(--space-7);
+  }
+
+  .detail-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  }
+
+  .grid-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-three,
+  .cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .stack {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  .inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+
+  .inline-actions--align-end {
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .form-row {
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statement-items,
+  .timeline,
+  .hero-points {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  .statement-items,
+  .hero-points {
+    margin-top: var(--space-6);
+  }
+
+  .statement-item-grid {
+    display: grid;
+    grid-template-columns: minmax(220px, 1.35fr) repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+
+  .badge-row,
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  .split-header,
+  .timeline-card__title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-5);
+  }
+
+  .evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: var(--space-4);
+  }
+}

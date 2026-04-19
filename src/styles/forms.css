@@ -1,0 +1,186 @@
+@layer forms {
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    padding: var(--space-4) var(--space-6);
+    background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+    color: #1c130b;
+    font-weight: var(--font-weight-bold);
+    transition: transform var(--transition-fast), opacity var(--transition-fast);
+  }
+
+  .button:hover {
+    transform: translateY(-1px);
+  }
+
+  .button:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  .button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    transform: none;
+  }
+
+  .button--secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    border-color: var(--border);
+  }
+
+  .button--ghost {
+    background: transparent;
+    color: var(--muted);
+    border-color: var(--border);
+  }
+
+  .form-card {
+    padding: var(--space-9);
+  }
+
+  .form-grid,
+  .field {
+    display: grid;
+  }
+
+  .form-grid {
+    gap: var(--space-6);
+  }
+
+  .field {
+    gap: var(--space-2);
+  }
+
+  .field label {
+    font-weight: var(--font-weight-semibold);
+  }
+
+  .editor-mode-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+  }
+
+  .editor-section {
+    padding: var(--space-8);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border);
+    background: var(--color-surface-elevated);
+  }
+
+  .input,
+  .textarea {
+    width: 100%;
+    min-height: 44px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--color-surface-input);
+    color: var(--text);
+    padding: var(--space-4) var(--space-5);
+    outline: none;
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  }
+
+  .input:focus,
+  .textarea:focus {
+    border-color: rgba(242, 139, 48, 0.5);
+    box-shadow: var(--focus-ring);
+  }
+
+  .textarea {
+    min-height: 320px;
+    resize: vertical;
+  }
+
+  .statement-item-row {
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    background: rgba(6, 10, 16, 0.5);
+  }
+
+  .statement-item-row__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    margin-bottom: var(--space-5);
+  }
+
+  .badge,
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    background: var(--color-surface-elevated);
+  }
+
+  .chip--success {
+    color: var(--success);
+    background: var(--success-soft);
+  }
+
+  .chip--danger {
+    color: var(--danger);
+    background: var(--danger-soft);
+  }
+
+  .chip--info {
+    color: var(--accent-strong);
+    background: var(--info-soft);
+  }
+
+  .chip-button {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 40px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-pill);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-surface-elevated);
+    color: var(--muted);
+    transition:
+      border-color var(--transition-fast),
+      background var(--transition-fast),
+      color var(--transition-fast),
+      transform var(--transition-fast);
+  }
+
+  .chip-button:hover {
+    transform: translateY(-1px);
+  }
+
+  .chip-button:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  .chip-button--active {
+    border-color: rgba(242, 139, 48, 0.45);
+    background: var(--info-soft);
+    color: var(--accent-strong);
+  }
+
+  .chip-button__count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.75rem;
+    border-radius: var(--radius-pill);
+    padding: 0 var(--space-2);
+    background: rgba(255, 255, 255, 0.08);
+    font-size: var(--font-size-body-sm);
+  }
+}

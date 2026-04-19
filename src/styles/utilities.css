@@ -1,0 +1,9 @@
+@layer utilities {
+  .spacer-top {
+    margin-top: var(--space-9);
+  }
+
+  .spacer-bottom {
+    margin-bottom: var(--space-9);
+  }
+}

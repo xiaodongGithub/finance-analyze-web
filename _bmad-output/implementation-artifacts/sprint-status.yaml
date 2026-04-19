@@ -1,0 +1,133 @@
+project: finance-analyze-web
+plan_name: finance-analyze-web-mvp
+status: completed
+planning_date: 2026-04-18
+last_updated: 2026-04-19
+readiness_report: ../planning-artifacts/finance-analyze-web-implementation-readiness.md
+
+current_phase: sprint-3-completed
+current_sprint:
+  sprint_id: sprint-3
+  name: 体验增强与发布准备
+  goal: 收尾样式与本地体验增强，补齐测试、响应式和演示准备，视容量决定是否加入图表能力。
+  status: completed
+  sprint_plan: sprint-3-experience-enhancement-and-release-readiness.md
+  next_story:
+    id: COMPLETED
+    title: 所有规划 stories 已完成，进入最终验收与发布评估
+    status: completed
+  stories:
+    - id: E1-S1
+      title: 统一页面状态反馈与文案规范
+      status: completed
+    - id: E1-S2
+      title: 增强 API client 与错误归一化处理
+      status: completed
+    - id: E1-S3
+      title: 建立前端测试脚手架与样例夹具
+      status: completed
+    - id: E2-S1
+      title: 增加表单化导入编辑器
+      status: completed
+    - id: E2-S2
+      title: 完善导入前校验与样例模板能力
+      status: completed
+    - id: E2-S3
+      title: 增强导入状态页的过程反馈与结果摘要
+      status: completed
+    - id: E2-S4
+      title: 加入最近导入记录与快捷入口
+      status: completed
+    - id: E3-S1
+      title: 升级公司工作台导航体验
+      status: completed
+    - id: E3-S2
+      title: 优化单期分析页的信息层次
+      status: completed
+    - id: E3-S3
+      title: 增加分析上下文保持能力
+      status: completed
+    - id: E3-S4
+      title: 增加单期事实与指标的筛选聚焦能力
+      status: completed
+    - id: E4-S1
+      title: 增强多期对比表格的语义清晰度
+      status: completed
+    - id: E4-S2
+      title: 加入趋势图表视图
+      status: completed
+    - id: E4-S3
+      title: 增加观察结果时间线与严重级别概览
+      status: completed
+    - id: E5-S1
+      title: 补齐主流程端到端测试
+      status: completed
+    - id: E1-S4
+      title: 整理样式结构与视觉令牌
+      status: completed
+    - id: E5-S2
+      title: 完成可访问性与响应式审查修复
+      status: completed
+    - id: E5-S3
+      title: 完善开发运行手册与演示路径
+      status: completed
+
+upcoming_sprints:
+  - sprint_id: sprint-2
+    name: 状态页与分析工作台增强
+    goal: 完善导入状态摘要、强化公司工作台导航，并优化单期分析的可读性与信息层次。
+    planned_stories: []
+  - sprint_id: sprint-3
+    name: 体验增强与发布准备
+    goal: 收尾样式与本地体验增强，补齐测试、响应式和演示准备，视容量决定是否加入图表能力。
+    planned_stories: []
+
+epic_progress:
+  - epic_id: E1
+    name: 前端工程基础加固
+    status: completed
+    story_count: 4
+  - epic_id: E2
+    name: 导入与状态工作流完善
+    status: completed
+    story_count: 4
+  - epic_id: E3
+    name: 公司工作台与单期分析体验强化
+    status: completed
+    story_count: 4
+  - epic_id: E4
+    name: 多期对比与洞察可视化增强
+    status: completed
+    story_count: 3
+  - epic_id: E5
+    name: 质量保障与发布准备
+    status: completed
+    story_count: 3
+
+key_dependencies:
+  - E1-S1 是统一前端反馈模式和中文文案的起点。
+  - E1-S2 需要在 E1-S1 之后完成，以便页面层减少重复错误逻辑。
+  - E1-S3 应尽早落地，避免后续页面增强在无测试保护下扩张。
+  - E2-S2 依赖 E2-S1，因为导入前校验与模板能力需要建立在表单化导入结构之上。
+  - E2-S3 需要 E2-S2 完成后再进入，才能确保状态页与导入体验一致。
+  - E2-S4 依赖 E2-S3，以便复用状态页已经补齐的导入与公司信息。
+  - E3-S1 依赖 E2-S4，因为公司工作台需要复用最近访问快捷入口。
+  - E3-S2 依赖 E3-S1，因为分析页的信息层次需要和工作台导航节奏衔接。
+  - E4-S1 依赖 E3-S2，以便沿用已经理顺的单期分析信息层次。
+  - E3 与 E4 的主要体验增强建议在导入流程打稳后推进。
+
+risks:
+  - 当前自动化测试基础已经建立，但覆盖范围仍然较小，后续 story 需要同步补测试。
+  - Sprint 1 如果同时纳入图表和本地历史记录，容易拉长实现周期并稀释主路径价值。
+  - 表单化导入编辑器范围若不控制，可能演变为复杂的多层动态表单系统。
+
+post_completion_actions:
+  - sprint_plan: sprint-3-experience-enhancement-and-release-readiness.md
+  - final_acceptance: final-acceptance-and-release-readiness.md
+  - local_proxy_smoke_test: final-acceptance-and-release-readiness.md
+
+implementation_rules:
+  - 优先保证主路径稳定，不在 Sprint 1 引入趋势图表与本地历史记录。
+  - 新增页面能力必须伴随明确的加载态、错误态与空态。
+  - 不新增后端接口依赖，所有 Sprint 1 工作均建立在现有 API 之上。
+  - 每完成一个 story，都应保持构建与 lint 可通过。

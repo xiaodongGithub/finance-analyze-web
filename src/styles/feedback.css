@@ -1,0 +1,66 @@
+@layer feedback {
+  .message {
+    padding: var(--space-6) var(--space-7);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .message h4 {
+    margin: 0 0 var(--space-2);
+  }
+
+  .message p,
+  .message ul {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .message ul {
+    padding-left: var(--space-7);
+  }
+
+  .message .inline-actions {
+    margin-top: var(--space-6);
+  }
+
+  .message--success {
+    border-color: rgba(140, 227, 170, 0.24);
+    background: var(--success-soft);
+  }
+
+  .message--error {
+    border-color: rgba(255, 140, 132, 0.22);
+    background: var(--danger-soft);
+  }
+
+  .message--info {
+    border-color: rgba(242, 139, 48, 0.22);
+    background: var(--info-soft);
+  }
+
+  .empty-card {
+    text-align: center;
+  }
+
+  .empty-card h3 {
+    margin: 0 0 var(--space-2);
+    color: var(--text);
+  }
+
+  .empty-card .inline-actions {
+    justify-content: center;
+  }
+
+  .empty-card--left {
+    text-align: left;
+  }
+
+  .empty-card--left .inline-actions {
+    justify-content: flex-start;
+  }
+
+  .link-inline {
+    color: var(--accent-strong);
+  }
+}

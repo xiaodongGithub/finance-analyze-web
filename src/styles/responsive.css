@@ -1,0 +1,65 @@
+@layer responsive {
+  @media (max-width: 980px) {
+    .hero,
+    .detail-grid,
+    .grid-three,
+    .cards-grid,
+    .grid-two {
+      grid-template-columns: 1fr;
+    }
+
+    .app-header__inner {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .statement-item-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .app-main,
+    .app-header__inner,
+    .app-footer {
+      width: min(100% - var(--container-gutter-mobile), var(--container-width));
+    }
+
+    .nav {
+      width: 100%;
+    }
+
+    .nav-link {
+      flex: 1 1 140px;
+    }
+
+    .hero__headline,
+    .surface,
+    .form-card,
+    .stat-card,
+    .metric-card,
+    .timeline-card,
+    .observation-card,
+    .empty-card {
+      border-radius: var(--radius-xl);
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .inline-actions {
+      align-items: stretch;
+      flex-direction: column;
+    }
+
+    .inline-actions > .button,
+    .inline-actions > a.button {
+      width: 100%;
+    }
+
+    .hero__headline h1 {
+      font-size: 2.4rem;
+    }
+  }
+}
